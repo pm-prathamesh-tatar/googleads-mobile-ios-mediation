@@ -13,7 +13,10 @@
 // limitations under the License.
 
 @preconcurrency import GoogleMobileAds
+// Fall back to the example app's bridging header when the OpenWrapSDK module is unavailable.
+#if canImport(OpenWrapSDK)
 import OpenWrapSDK
+#endif
 
 @objc(GADMediationAdapterPubMatic)
 final class PubMaticAdapter: NSObject, RTBAdapter {

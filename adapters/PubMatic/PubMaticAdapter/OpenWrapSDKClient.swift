@@ -12,7 +12,10 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
+// Fall back to the example app's bridging header when the OpenWrapSDK module is unavailable.
+#if canImport(OpenWrapSDK)
 import OpenWrapSDK
+#endif
 import UIKit
 
 /// Factory that creates OpenWrapSDKClient.

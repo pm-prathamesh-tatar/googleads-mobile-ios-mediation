@@ -94,6 +94,7 @@
 		2B7390D226E0A76000D12EE5 /* ExampleNativeAdView.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ExampleNativeAdView.h; sourceTree = "<group>"; };
 		2B7390D326E0A76000D12EE5 /* ExampleNativeAdView.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = ExampleNativeAdView.m; sourceTree = "<group>"; };
 		2B7390D626E0A77700D12EE5 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/ExampleNativeAdView.xib; sourceTree = "<group>"; };
+		382DD94308F4472DBA95BE79 /* MediationExample-Bridging-Header.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "MediationExample-Bridging-Header.h"; sourceTree = "<group>"; };
 		4A0575BB1C287FFB0085EBE0 /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = MediationExample/Info.plist; sourceTree = SOURCE_ROOT; };
 		4A0575BC1C287FFB0085EBE0 /* main.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = main.m; path = MediationExample/main.m; sourceTree = SOURCE_ROOT; };
 		4A8B03741C286FDA0052A060 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = MediationExample/Base.lproj/LaunchScreen.xib; sourceTree = SOURCE_ROOT; };
@@ -172,6 +173,7 @@
 				4A93FA3A1C286D8F00479579 /* AppDelegate.m */,
 				03FCF561AA5B49C2A3C7AC07 /* SceneDelegate.h */,
 				DEC8AFDF1191487690BEFA92 /* SceneDelegate.m */,
+				382DD94308F4472DBA95BE79 /* MediationExample-Bridging-Header.h */,
 				2B7390D226E0A76000D12EE5 /* ExampleNativeAdView.h */,
 				2B7390D326E0A76000D12EE5 /* ExampleNativeAdView.m */,
 				4A93FA481C286D8F00479579 /* Images.xcassets */,
@@ -567,6 +569,7 @@
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = "Google.$(PRODUCT_NAME:rfc1034identifier)";
 				PRODUCT_NAME = MediationExample;
+				SWIFT_OBJC_BRIDGING_HEADER = "MediationExample/MediationExample-Bridging-Header.h";
 				SWIFT_SWIFT3_OBJC_INFERENCE = Default;
 				SWIFT_VERSION = 4.2;
 			};
@@ -616,6 +619,7 @@
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = "Google.$(PRODUCT_NAME:rfc1034identifier)";
 				PRODUCT_NAME = MediationExample;
+				SWIFT_OBJC_BRIDGING_HEADER = "MediationExample/MediationExample-Bridging-Header.h";
 				SWIFT_SWIFT3_OBJC_INFERENCE = Default;
 				SWIFT_VERSION = 4.2;
 			};
