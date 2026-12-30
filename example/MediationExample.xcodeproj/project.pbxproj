@@ -21,6 +21,16 @@
 		4A93FA521C286D8F00479579 /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 4A93FA3A1C286D8F00479579 /* AppDelegate.m */; };
 		4A93FA591C286D8F00479579 /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 4A93FA481C286D8F00479579 /* Images.xcassets */; };
 		4A93FA601C286D8F00479579 /* ViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 4A93FA511C286D8F00479579 /* ViewController.m */; };
+		5E72620B30E564B000AF3ADA /* RewardedAdLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E72620830E564B000AF3ADA /* RewardedAdLoader.swift */; };
+		5E72620C30E564B000AF3ADA /* Util.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E72620930E564B000AF3ADA /* Util.swift */; };
+		5E72620D30E564B000AF3ADA /* PubMaticAdapterExtras.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E72620730E564B000AF3ADA /* PubMaticAdapterExtras.swift */; };
+		5E72620E30E564B000AF3ADA /* NativeAdProxy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E72620330E564B000AF3ADA /* NativeAdProxy.swift */; };
+		5E72620F30E564B000AF3ADA /* OpenWrapSDKClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E72620430E564B000AF3ADA /* OpenWrapSDKClient.swift */; };
+		5E72621030E564B000AF3ADA /* BannerAdLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E72620030E564B000AF3ADA /* BannerAdLoader.swift */; };
+		5E72621130E564B000AF3ADA /* InterstitialAdLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E72620130E564B000AF3ADA /* InterstitialAdLoader.swift */; };
+		5E72621230E564B000AF3ADA /* NativeAdLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E72620230E564B000AF3ADA /* NativeAdLoader.swift */; };
+		5E72621330E564B000AF3ADA /* PubMaticAdapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E72620530E564B000AF3ADA /* PubMaticAdapter.swift */; };
+		5E72621430E564B000AF3ADA /* PubMaticAdapterError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E72620630E564B000AF3ADA /* PubMaticAdapterError.swift */; };
 		AE5DE0491F3E0F32005C0A1D /* StartViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = AE5DE0481F3E0F32005C0A1D /* StartViewController.m */; };
 		AE5DE0511F3E1510005C0A1D /* SampleCustomEventConstantsSwift.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE5DE04B1F3E1510005C0A1D /* SampleCustomEventConstantsSwift.swift */; };
 		AE5DE0521F3E1510005C0A1D /* SampleCustomEventBannerSwift.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE5DE04C1F3E1510005C0A1D /* SampleCustomEventBannerSwift.swift */; };
@@ -93,6 +103,16 @@
 		4A93FA481C286D8F00479579 /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Images.xcassets; path = MediationExample/Images.xcassets; sourceTree = SOURCE_ROOT; };
 		4A93FA501C286D8F00479579 /* ViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = ViewController.h; path = MediationExample/ViewController.h; sourceTree = SOURCE_ROOT; };
 		4A93FA511C286D8F00479579 /* ViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = ViewController.m; path = MediationExample/ViewController.m; sourceTree = SOURCE_ROOT; };
+		5E72620030E564B000AF3ADA /* BannerAdLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BannerAdLoader.swift; sourceTree = "<group>"; };
+		5E72620130E564B000AF3ADA /* InterstitialAdLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InterstitialAdLoader.swift; sourceTree = "<group>"; };
+		5E72620230E564B000AF3ADA /* NativeAdLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NativeAdLoader.swift; sourceTree = "<group>"; };
+		5E72620330E564B000AF3ADA /* NativeAdProxy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NativeAdProxy.swift; sourceTree = "<group>"; };
+		5E72620430E564B000AF3ADA /* OpenWrapSDKClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenWrapSDKClient.swift; sourceTree = "<group>"; };
+		5E72620530E564B000AF3ADA /* PubMaticAdapter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PubMaticAdapter.swift; sourceTree = "<group>"; };
+		5E72620630E564B000AF3ADA /* PubMaticAdapterError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PubMaticAdapterError.swift; sourceTree = "<group>"; };
+		5E72620730E564B000AF3ADA /* PubMaticAdapterExtras.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PubMaticAdapterExtras.swift; sourceTree = "<group>"; };
+		5E72620830E564B000AF3ADA /* RewardedAdLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RewardedAdLoader.swift; sourceTree = "<group>"; };
+		5E72620930E564B000AF3ADA /* Util.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Util.swift; sourceTree = "<group>"; };
 		AE5DE0471F3E0F32005C0A1D /* StartViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = StartViewController.h; path = MediationExample/StartViewController.h; sourceTree = SOURCE_ROOT; };
 		AE5DE0481F3E0F32005C0A1D /* StartViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = StartViewController.m; path = MediationExample/StartViewController.m; sourceTree = SOURCE_ROOT; };
 		AE5DE04B1F3E1510005C0A1D /* SampleCustomEventConstantsSwift.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SampleCustomEventConstantsSwift.swift; sourceTree = "<group>"; };
@@ -126,6 +146,7 @@
 		26E462A91B8693F600D2C50F = {
 			isa = PBXGroup;
 			children = (
+				5E72620A30E564B000AF3ADA /* PubMaticAdapter */,
 				26E462E61B87BFB500D2C50F /* CustomEvent */,
 				AE5DE04A1F3E14FA005C0A1D /* CustomEventSwift */,
 				26E462B41B8693F600D2C50F /* MediationExample */,
@@ -198,6 +219,24 @@
 			);
 			name = "Supporting Files";
 			sourceTree = "<group>";
+		};
+		5E72620A30E564B000AF3ADA /* PubMaticAdapter */ = {
+			isa = PBXGroup;
+			children = (
+				5E72620030E564B000AF3ADA /* BannerAdLoader.swift */,
+				5E72620130E564B000AF3ADA /* InterstitialAdLoader.swift */,
+				5E72620230E564B000AF3ADA /* NativeAdLoader.swift */,
+				5E72620330E564B000AF3ADA /* NativeAdProxy.swift */,
+				5E72620430E564B000AF3ADA /* OpenWrapSDKClient.swift */,
+				5E72620530E564B000AF3ADA /* PubMaticAdapter.swift */,
+				5E72620630E564B000AF3ADA /* PubMaticAdapterError.swift */,
+				5E72620730E564B000AF3ADA /* PubMaticAdapterExtras.swift */,
+				5E72620830E564B000AF3ADA /* RewardedAdLoader.swift */,
+				5E72620930E564B000AF3ADA /* Util.swift */,
+			);
+			name = PubMaticAdapter;
+			path = ../adapters/PubMatic/PubMaticAdapter;
+			sourceTree = SOURCE_ROOT;
 		};
 		74DBB23D50D2FE6107613784 /* Frameworks */ = {
 			isa = PBXGroup;
@@ -342,6 +381,16 @@
 				26E463031B890E8800D2C50F /* SampleCustomEventNativeAd.m in Sources */,
 				4A93FA521C286D8F00479579 /* AppDelegate.m in Sources */,
 				C09D01EF627C497AA1DC0FE5 /* SceneDelegate.m in Sources */,
+				5E72620B30E564B000AF3ADA /* RewardedAdLoader.swift in Sources */,
+				5E72620C30E564B000AF3ADA /* Util.swift in Sources */,
+				5E72620D30E564B000AF3ADA /* PubMaticAdapterExtras.swift in Sources */,
+				5E72620E30E564B000AF3ADA /* NativeAdProxy.swift in Sources */,
+				5E72620F30E564B000AF3ADA /* OpenWrapSDKClient.swift in Sources */,
+				5E72621030E564B000AF3ADA /* BannerAdLoader.swift in Sources */,
+				5E72621130E564B000AF3ADA /* InterstitialAdLoader.swift in Sources */,
+				5E72621230E564B000AF3ADA /* NativeAdLoader.swift in Sources */,
+				5E72621330E564B000AF3ADA /* PubMaticAdapter.swift in Sources */,
+				5E72621430E564B000AF3ADA /* PubMaticAdapterError.swift in Sources */,
 				C22A2A6527F2B62B0080B51B /* SampleCustomEvent.m in Sources */,
 				C2A0569327B72A7B0095E758 /* SampleCustomEventSwift.swift in Sources */,
 				4A93FA601C286D8F00479579 /* ViewController.m in Sources */,
