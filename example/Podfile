@@ -1,4 +1,4 @@
-platform :ios, '13.0'
+platform :ios, '15.0'
 workspace 'MediationExample.xcworkspace'
 
 target 'SampleAdSDK' do
@@ -9,9 +9,19 @@ target 'SampleAdSDK' do
     project 'MediationExample.xcodeproj'
     inherit! :search_paths
 
+    pod 'OpenWrapSDK', :path => '/Users/prathamesh.tatar/XProjects/SDK/iOS/03_OWSDK/pubmatic-ios-sdk[03]'
+
     if ENV['BUILD_SNIPPETS']
       pod 'Snippets', :path => './Snippets'
     end
 
+  end
+end
+
+post_install do |installer|
+  installer.pods_project.targets.each do |target|
+    target.build_configurations.each do |config|
+      config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '15.0'
+    end
   end
 end
