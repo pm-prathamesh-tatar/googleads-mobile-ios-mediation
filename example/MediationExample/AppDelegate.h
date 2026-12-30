@@ -21,6 +21,7 @@
 
 @interface AppDelegate : UIResponder <UIApplicationDelegate>
 
-@property(nonatomic, strong) UIWindow *window;
+// The UIWindow is owned by the SceneDelegate (see SceneDelegate.h); with the
+// scene-based lifecycle the app delegate no longer manages a window.
 
 @end

@@ -1,4 +1,5 @@
 #import "AppDelegate.h"
+#import "SceneDelegate.h"
 
 @interface AppDelegate ()
 
@@ -19,7 +20,15 @@
 - (UISceneConfiguration *)application:(UIApplication *)application configurationForConnectingSceneSession:(UISceneSession *)connectingSceneSession options:(UISceneConnectionOptions *)options {
   // Called when a new scene session is being created.
   // Use this method to select a configuration to create the new scene with.
-  return [[UISceneConfiguration alloc] initWithName:@"Default Configuration" sessionRole:connectingSceneSession.role];
+  UISceneConfiguration *configuration = [[UISceneConfiguration alloc] initWithName:@"Default Configuration" sessionRole:connectingSceneSession.role];
+  // Set delegateClass explicitly instead of relying solely on the
+  // UISceneDelegateClassName string in Info.plist. With DEAD_CODE_STRIPPING=YES,
+  // a SceneDelegate referenced only by that string is stripped from the binary
+  // (nothing in code references the class), so UIKit fails to load it
+  // ("could not load class with name SceneDelegate") and shows a blank screen.
+  // Referencing [SceneDelegate class] here keeps the class in the binary.
+  configuration.delegateClass = [SceneDelegate class];
+  return configuration;
 }
 
 

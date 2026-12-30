@@ -99,12 +99,27 @@
   [alert addAction:close];
   [alert addAction:click];
 
-  [UIApplication.sharedApplication.keyWindow.rootViewController
-      presentViewController:alert
-                   animated:YES
-                 completion:^(void) {
-                   weakSelf.interstitialLoaded = NO;
-                 }];
+  // Scene-based apps have no single app-level key window; find the key window
+  // of a connected window scene instead of UIApplication.keyWindow.
+  UIWindow *keyWindow = nil;
+  for (UIScene *scene in UIApplication.sharedApplication.connectedScenes) {
+    if ([scene isKindOfClass:[UIWindowScene class]]) {
+      for (UIWindow *window in ((UIWindowScene *)scene).windows) {
+        if (window.isKeyWindow) {
+          keyWindow = window;
+          break;
+        }
+      }
+      if (keyWindow) {
+        break;
+      }
+    }
+  }
+  [keyWindow.rootViewController presentViewController:alert
+                                            animated:YES
+                                          completion:^(void) {
+                                            weakSelf.interstitialLoaded = NO;
+                                          }];
 }
 
 @end
