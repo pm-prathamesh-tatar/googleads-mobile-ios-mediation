@@ -19,6 +19,8 @@
 
 #import "SceneDelegate.h"
 
+#import "ViewController.h"
+
 @interface SceneDelegate ()
 
 @end
@@ -42,6 +44,13 @@
     self.window = [[UIWindow alloc] initWithWindowScene:(UIWindowScene *)scene];
     self.window.rootViewController = [storyboard instantiateInitialViewController];
   }
+  // Make the Objective-C demo the main (initial) screen, instead of the
+  // StartViewController ad-source selection list from Main.storyboard.
+  AdSourceConfig *config = [AdSourceConfig configWithType:AdSourceTypeCustomEventObjC];
+  ViewController *demoViewController = [ViewController controllerWithAdSourceConfig:config];
+  self.window.rootViewController =
+      [[UINavigationController alloc] initWithRootViewController:demoViewController];
+  [self.window makeKeyAndVisible];
 }
 
 - (void)sceneDidDisconnect:(UIScene *)scene {

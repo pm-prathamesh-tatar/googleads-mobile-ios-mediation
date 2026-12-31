@@ -26,8 +26,9 @@
 
 - (BOOL)application:(UIApplication *)application
     didFinishLaunchingWithOptions:(NSDictionary *)launchOptions {
+  // [DEBUG]: Explicitly clear ua for simulating fresh install.
+  [[NSUserDefaults standardUserDefaults] removeObjectForKey:@"POBInternalUserAgentKey"];
   [[GADMobileAds sharedInstance] startWithCompletionHandler:nil];
-
     // [OWSDK]: Add test device id
     GADMobileAds.sharedInstance.requestConfiguration.testDeviceIdentifiers = @[ @"bee259bf723b0fba1fc00be1af05f41d" ];
   return YES;

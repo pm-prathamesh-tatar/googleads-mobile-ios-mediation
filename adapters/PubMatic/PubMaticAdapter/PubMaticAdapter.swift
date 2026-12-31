@@ -40,6 +40,7 @@ final class PubMaticAdapter: NSObject, RTBAdapter {
     completionHandler: @escaping GADMediationAdapterSetUpCompletionBlock
   ) {
     do {
+      print("### [PubMaticAdapter] setUp isMainThread: \(Thread.isMainThread)")
       let client = OpenWrapSDKClientFactory.createClient()
 
       // Sets COPPA compliance based on MobileAds configuration.
@@ -104,6 +105,7 @@ final class PubMaticAdapter: NSObject, RTBAdapter {
     for params: RTBRequestParameters,
     completionHandler: @escaping GADRTBSignalCompletionHandler
   ) {
+    print("### [PubMaticAdapter] collectSignals isMainThread: \(Thread.isMainThread)")
     do throws(PubMaticAdapterError) {
       let adFormat = try Util.adFormat(from: params)
       guard let clientAdFormat = adFormat.toPOBAdFormat(with: params.adSize) else {
@@ -115,8 +117,10 @@ final class PubMaticAdapter: NSObject, RTBAdapter {
       }
       nonisolated(unsafe) let completionHandler = completionHandler
       DispatchQueue.main.async {
+        print("### [PubMaticAdapter] collectSignals MainThread [Start]")
         completionHandler(
           OpenWrapSDKClientFactory.createClient().collectSignals(for: clientAdFormat), nil)
+        print("### [PubMaticAdapter] collectSignals MainThread [End]")
       }
     } catch {
       completionHandler(nil, error.toNSError())
