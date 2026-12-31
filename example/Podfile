@@ -9,7 +9,7 @@ target 'SampleAdSDK' do
     project 'MediationExample.xcodeproj'
     inherit! :search_paths
 
-    pod 'OpenWrapSDK', :path => '/Users/prathamesh.tatar/XProjects/SDK/iOS/03_OWSDK/pubmatic-ios-sdk[03]'
+    pod 'OpenWrapSDK', :path => '../../pubmatic-ios-sdk'
 
     if ENV['BUILD_SNIPPETS']
       pod 'Snippets', :path => './Snippets'
